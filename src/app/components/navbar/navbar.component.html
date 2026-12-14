@@ -1,18 +1,11 @@
 <header class="site-header">
   <div class="container header-inner">
-    <a class="logo" href="#top" (click)="scrollToSection('top'); $event.preventDefault()">
-      JG<span class="logo-dot">.</span>
-    </a>
+    <a class="logo" href="#top">JG<span class="logo-dot">.</span></a>
 
     <nav class="nav" aria-label="Primary">
-      <button
-        type="button"
-        class="nav-link"
-        *ngFor="let link of navLinks"
-        (click)="scrollToSection(link.target)"
-      >
+      <a class="nav-link" *ngFor="let link of navLinks" [href]="'#' + link.target">
         {{ link.label }}
-      </button>
+      </a>
     </nav>
 
     <a
@@ -36,15 +29,19 @@
   </div>
 
   <div id="mobile-menu" class="mobile-menu" [class.open]="menuOpen()">
-    <button
-      type="button"
+    <a
       class="nav-link"
       *ngFor="let link of navLinks"
-      (click)="scrollToSection(link.target)"
+      [href]="'#' + link.target"
+      (click)="closeMenu()"
     >
       {{ link.label }}
-    </button>
-    <a class="btn btn-outline" href="Jefferson-Guanzing-Resume.pdf" download="Jefferson-Guanzing-Resume.pdf">
+    </a>
+    <a
+      class="btn btn-outline"
+      href="Jefferson-Guanzing-Resume.pdf"
+      download="Jefferson-Guanzing-Resume.pdf"
+    >
       Download résumé
     </a>
   </div>

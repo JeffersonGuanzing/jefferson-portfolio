@@ -1,59 +1,38 @@
 # JeffersonPortfolio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.1.
+Personal portfolio for Jefferson Guanzing, built with Angular 21 and prerendered to static HTML for deployment on Vercel.
 
 ## Development server
 
-To start a local development server, run:
-
 ```bash
-ng serve
+npm start
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
+Open `http://localhost:4200/`. The application reloads automatically when source files change.
 
 ## Building
 
-To build the project run:
-
 ```bash
-ng build
+npm run build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
+The production build prerenders the page and writes static assets to `dist/jefferson-portfolio/browser/`.
 
 ## Running end-to-end tests
 
-For end-to-end (e2e) testing, run:
+End-to-end tests use [Playwright](https://playwright.dev/) against the built static site.
 
 ```bash
-ng e2e
+npm run build
+npm test
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+`playwright.config.ts` starts `scripts/serve-static.mjs`, which serves `dist/jefferson-portfolio/browser/` on port 4173. The suite covers navigation, section rendering, profile and contact links, the résumé PDF, console errors, and the page with JavaScript disabled.
 
-## Additional Resources
+## Continuous integration
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+`.github/workflows/ci.yml` runs `npm ci`, `npm run build`, installs Chromium for Playwright, and runs the E2E suite on every push and pull request.
+
+## Additional resources
+
+For Angular CLI command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.

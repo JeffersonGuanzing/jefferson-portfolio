@@ -32,6 +32,10 @@ yarn-error.log
 # Miscellaneous
 /.vercel
 /.angular/cache
+/test-results
+/playwright-report
+/blob-report
+/playwright/.cache
 .sass-cache/
 /connect.lock
 /coverage
@@ -43,3 +47,10 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+# Local tooling / scratch files
+/.kilo/
+/cartint-api-case-study.md
+/cartint-api-repo/
+/opencode.json
+/repomix-output.xml

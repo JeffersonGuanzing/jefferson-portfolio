@@ -1,74 +1,147 @@
 <section id="work" class="section">
   <div class="section-heading">
-    <p class="section-label">Selected work</p>
-    <h2 class="section-title">Products built end to end.</h2>
+    <p class="section-label">Portfolio</p>
+    <h2 class="section-title">Selected Work</h2>
     <p class="section-subtitle">
-      Enterprise systems delivered across inventory, education, and service operations.
+      Enterprise systems across inventory, education and service operations.
     </p>
   </div>
 
-  <div class="projects-grid">
-    <!-- Tally — Warehouse & Inventory Management -->
-    <article class="project-card">
-      <div class="project-preview" aria-hidden="true">
-        <div class="preview-bar">
-          <span class="preview-brand">TALLY</span>
-          <span class="preview-page">Dashboard</span>
+  <!-- Featured: Tally cycle counting -->
+  <article class="featured-project">
+    <div class="project-preview featured-preview" aria-hidden="true">
+      <div class="preview-bar">
+        <span class="preview-brand">TALLY</span>
+        <span class="preview-page">Cycle count · Zone B</span>
+      </div>
+      <div class="preview-body">
+        <div class="count-header">
+          <div class="count-field">
+            <span>Location</span>
+            <strong>Zone B · Bin B-14</strong>
+          </div>
+          <div class="count-field">
+            <span>Method</span>
+            <strong>QR scan</strong>
+          </div>
         </div>
-        <div class="preview-body">
-          <div class="metric-grid">
-            <div class="metric"><strong>24</strong><span>Active operations</span></div>
-            <div class="metric"><strong>9</strong><span>Pending actions</span></div>
-            <div class="metric"><strong>82%</strong><span>Avg completion</span></div>
+
+        <div class="checkpoint-flow">
+          <div class="checkpoint is-done">
+            <span class="checkpoint-index">01</span>
+            <span class="checkpoint-name">Acknowledgement</span>
+            <span class="checkpoint-state">Accepted</span>
+          </div>
+          <div class="checkpoint is-done">
+            <span class="checkpoint-index">02</span>
+            <span class="checkpoint-name">Materialization</span>
+            <span class="checkpoint-state">Materialized</span>
+          </div>
+          <div class="checkpoint is-active">
+            <span class="checkpoint-index">03</span>
+            <span class="checkpoint-name">Verification</span>
+            <span class="checkpoint-state">In review</span>
+          </div>
+          <div class="checkpoint">
+            <span class="checkpoint-index">04</span>
+            <span class="checkpoint-name">Approval</span>
+            <span class="checkpoint-state">Pending</span>
+          </div>
+        </div>
+
+        <div class="preview-panels">
+          <div class="panel">
+            <p class="panel-title">Count review · Bin B-14</p>
+            <div class="table variance-table">
+              <div class="table-row table-head">
+                <span>SKU</span><span>System</span><span>Counted</span><span>Variance</span>
+              </div>
+              <div class="table-row">
+                <span>SKU-10482</span><span>48</span><span>46</span
+                ><span class="status-open">−2</span>
+              </div>
+              <div class="table-row">
+                <span>SKU-10497</span><span>30</span><span>30</span
+                ><span class="status-done">0</span>
+              </div>
+              <div class="table-row">
+                <span>SKU-10504</span><span>12</span><span>13</span
+                ><span class="status-info">+1</span>
+              </div>
+            </div>
           </div>
 
           <div class="panel">
-            <p class="panel-title">Pending tasks</p>
-            <div class="table">
-              <div class="table-row table-head">
-                <span>Operation</span><span>Type</span><span>Status</span>
+            <p class="panel-title">Audit trail</p>
+            <div class="audit-list">
+              <div class="audit-row">
+                <span>Counted</span><span>QR scan · Bin B-14</span>
               </div>
-              <div class="table-row">
-                <span>Receive PO-1048</span><span>Inbound</span
-                ><span class="status-info">In progress</span>
+              <div class="audit-row">
+                <span>Verified</span><span>Pending approval</span>
               </div>
-              <div class="table-row">
-                <span>Cycle count · Zone B</span><span>Audit</span><span>Assigned</span>
-              </div>
-              <div class="table-row">
-                <span>Putaway · Bin A-12</span><span>Putaway</span
-                ><span class="status-open">Awaiting approval</span>
-              </div>
-              <div class="table-row">
-                <span>Approve · GRN-2081</span><span>Approval</span
-                ><span class="status-done">Completed</span>
+              <div class="audit-row">
+                <span>Adjustment</span><span>Applies on approval</span>
               </div>
             </div>
           </div>
         </div>
       </div>
+    </div>
 
-      <div class="project-body">
-        <p class="project-eyebrow">01 / Warehouse &amp; Inventory</p>
-        <h3 class="project-title">Tally</h3>
-        <p class="project-summary">
-          Multi-tenant inventory platform for warehouse locations, zones, and bins, with auditable
-          stock checkpoints.
-        </p>
-        <p class="project-contribution">
-          <span>Built</span> checkpoint transitions, cycle counting, audit history, and role-based
-          operational dashboards.
-        </p>
-        <ul class="tags" aria-label="Technologies used">
-          <li>.NET Core</li>
-          <li>Angular</li>
-          <li>GraphQL</li>
-          <li>SignalR</li>
-        </ul>
-        <p class="project-meta">Private project <span aria-hidden="true">·</span> Jan – Nov 2026</p>
+    <div class="featured-body">
+      <p class="project-eyebrow">01 / Warehouse &amp; Inventory · Cycle counting</p>
+      <h3 class="project-title">Tally</h3>
+      <p class="project-summary">
+        Multi-tenant inventory platform for warehouse locations, zones, bins and auditable stock
+        checkpoints, with cycle counting at its center.
+      </p>
+
+      <div class="featured-blocks">
+        <section class="featured-block">
+          <h4>What I shaped</h4>
+          <ul class="featured-list">
+            <li>User stories and acceptance criteria for the cycle counting workflow.</li>
+            <li>
+              A cycle counting proposal and workflow diagrams, including how partner systems receive
+              inventory changes.
+            </li>
+            <li>A 12-screen mockup of the full count-to-approval flow.</li>
+          </ul>
+        </section>
+
+        <section class="featured-block">
+          <h4>What I built</h4>
+          <p>
+            A multi-tenant .NET and Angular warehouse platform covering locations, zones, bins and
+            an SKU catalog, with staged item-movement checkpoints (acknowledgement, materialization,
+            verification, approval), audit logs, QR-based mobile views and role-based dashboards.
+          </p>
+        </section>
+
+        <section class="featured-block">
+          <h4>How I knew it worked</h4>
+          <p>
+            I validated the design against the acceptance criteria before building further.
+            Approved variances apply directly to inventory without a warehouse operation, and the
+            audit log makes every adjustment traceable to who counted, who approved and what
+            changed.
+          </p>
+        </section>
       </div>
-    </article>
 
+      <ul class="tags" aria-label="Technologies used">
+        <li>.NET</li>
+        <li>Angular</li>
+        <li>GraphQL</li>
+        <li>SignalR</li>
+      </ul>
+
+      <p class="project-meta">Private project <span aria-hidden="true">·</span> Jan – Nov 2026</p>
+    </div>
+  </article>
+
+  <div class="projects-grid projects-grid--three">
     <!-- Student Portal -->
     <article class="project-card">
       <div class="project-preview" aria-hidden="true">
@@ -286,8 +359,8 @@
   <div class="note">
     <span class="note-label">Note</span>
     <span class="note-text">
-      UI previews are illustrative recreations with sample data. Full screenshots for private
-      projects are available on request.
+      Company source code is proprietary. UI previews are illustrative recreations with sample
+      data; full screenshots for private projects are available on request.
     </span>
   </div>
 </section>

@@ -13,21 +13,19 @@ export class NavbarComponent {
 
   readonly navLinks = [
     { label: 'About', target: 'about' },
+    { label: 'AI', target: 'ai' },
     { label: 'Experience', target: 'experience' },
-    { label: 'Projects', target: 'work' },
+    { label: 'Work', target: 'work' },
+    { label: 'Testing', target: 'testing' },
     { label: 'Skills', target: 'skills' },
     { label: 'Contact', target: 'contact' },
   ];
 
-  scrollToSection(sectionId: string) {
-    this.menuOpen.set(false);
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  }
-
   toggleMenu() {
     this.menuOpen.update((open) => !open);
+  }
+
+  closeMenu() {
+    this.menuOpen.set(false);
   }
 }

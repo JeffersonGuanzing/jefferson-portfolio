@@ -173,10 +173,35 @@ svg {
   color: var(--accent);
 }
 
+/* Skip link */
+
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 100;
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  transform: translateY(-160%);
+  transition: transform 0.2s ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+  color: var(--text);
+}
+
 /* Scroll reveal (appScrollReveal directive animates opacity/transform inline) */
 app-about,
+app-ai-workflow,
 app-experience,
 app-projects,
+app-testing,
 app-skills,
 app-contact {
   display: block;

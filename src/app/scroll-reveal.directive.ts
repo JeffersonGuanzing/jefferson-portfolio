@@ -8,6 +8,11 @@ export class ScrollRevealDirective implements OnInit {
     constructor(private el: ElementRef, private renderer: Renderer2) { }
 
     ngOnInit() {
+        // Prerendering and non-DOM environments must not bake in `opacity: 0`.
+        if (typeof window === 'undefined' || typeof IntersectionObserver === 'undefined') {
+            return;
+        }
+
         this.renderer.setStyle(this.el.nativeElement, 'opacity', '0');
         this.renderer.setStyle(this.el.nativeElement, 'transform', 'translateY(30px)');
         this.renderer.setStyle(this.el.nativeElement, 'transition', 'all 0.8s cubic-bezier(0.2, 1, 0.3, 1)');

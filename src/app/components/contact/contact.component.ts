@@ -11,4 +11,5 @@ import { CommonModule } from '@angular/common';
 export class ContactComponent {
   readonly email = 'jefferson.b.guanzing@gmail.com';
   readonly linkedIn = 'https://www.linkedin.com/in/jefferson-guanzing/';
+  readonly github = 'https://github.com/JeffersonGuanzing';
 }

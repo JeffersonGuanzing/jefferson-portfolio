@@ -1,109 +1,55 @@
-.about-section {
-    padding: 100px 40px;
-}
-
-.section-tag {
-    color: var(--accent-cyan);
-    margin-bottom: 40px;
-    font-size: 0.9rem;
-    letter-spacing: 2px;
-}
-
 .about-grid {
-    display: grid;
-    grid-template-columns: 1fr 2fr;
-    gap: 60px;
-    align-items: center;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
 }
 
-.about-image-column {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
+.info-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 164px;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
 }
 
-.avatar-container {
-    width: 250px;
-    height: 250px;
-    border-radius: 8px;
-    padding: 4px;
-    background: linear-gradient(135deg, var(--accent-cyan), transparent);
-    margin-bottom: 30px;
-    overflow: hidden;
+.card-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: var(--accent);
 }
 
-.profile-avatar {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 4px;
-    display: block;
+.card-title {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.2px;
+  color: var(--text);
 }
 
-.name-badge {
-    h2 {
-        margin-bottom: 5px;
-    }
-
-    .accent-text {
-        color: var(--accent-cyan);
-        margin: 0;
-    }
+.card-meta {
+  font-size: 15px;
+  line-height: 21px;
+  font-weight: 500;
+  color: var(--text-muted);
 }
 
-.about-card {
-    background: #161b22;
-    border: 1px solid #30363d;
-    border-radius: 8px;
-    padding: 20px;
+.card-note {
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--text-muted);
 }
 
-.summary-text {
-    font-size: 1.1rem;
-    line-height: 1.7;
-    color: #8b949e;
-    margin-bottom: 20px;
+@media (max-width: 640px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
 
-    strong {
-        color: #fff;
-        font-weight: 600;
-    }
-}
-
-.about-stats {
-    display: flex;
-    gap: 40px;
-    margin-top: 40px;
-    padding-top: 30px;
-    border-top: 1px solid #30363d;
-}
-
-.stat-item {
-    display: flex;
-    flex-direction: column;
-
-    .stat-value {
-        font-size: 2rem;
-        color: var(--accent-amber);
-        line-height: 1;
-    }
-
-    .stat-label {
-        font-size: 0.8rem;
-        color: #8b949e;
-        text-transform: uppercase;
-        margin-top: 5px;
-    }
-}
-
-@media (max-width: 992px) {
-    .about-grid {
-        grid-template-columns: 1fr;
-        text-align: center;
-    }
-
-    .about-stats {
-        justify-content: center;
-    }
+  .info-card {
+    min-height: 0;
+  }
 }

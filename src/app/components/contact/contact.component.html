@@ -1,56 +1,30 @@
-<section id="contact" class="contact-section footer">
-    <div class="container text-center">
-        <h2 class="syne-800 display-heading">Let's Build Something Together.</h2>
+<section id="contact" class="contact-section">
+  <div class="contact-card">
+    <p class="section-label">Let’s build something</p>
+    <h2 class="contact-title">Have a role or project in mind?</h2>
+    <p class="contact-sub">
+      Open to remote .NET and full-stack roles. Let’s talk about the problems your team is solving.
+    </p>
 
-        <div class="contact-methods">
-            <mat-list>
-                <mat-list-item *ngFor="let item of contactItems">
-                    <mat-icon matListItemIcon class="accent-text">{{ item.icon }}</mat-icon>
-                    <a *ngIf="item.url" [href]="item.url" target="_blank" class="contact-link mono-font">{{ item.text }}</a>
-                    <span *ngIf="!item.url" class="mono-font">{{ item.text }}</span>
-                </mat-list-item>
-            </mat-list>
-        </div>
+    <a class="contact-email" [href]="'mailto:' + email">{{ email }}</a>
 
-        <div class="contact-form-container">
-            <form [formGroup]="contactForm" (ngSubmit)="onSubmit()" class="contact-form">
-                <div class="form-row">
-                    <mat-form-field appearance="outline" class="form-field">
-                        <mat-label>Name</mat-label>
-                        <input matInput formControlName="name" placeholder="Your Name">
-                        <mat-error *ngIf="contactForm.get('name')?.hasError('required')">Name is required</mat-error>
-                    </mat-form-field>
-
-                    <mat-form-field appearance="outline" class="form-field">
-                        <mat-label>Email</mat-label>
-                        <input matInput formControlName="email" placeholder="Your Email" type="email">
-                        <mat-error *ngIf="contactForm.get('email')?.hasError('required')">Email is required</mat-error>
-                        <mat-error *ngIf="contactForm.get('email')?.hasError('email')">Invalid email format</mat-error>
-                    </mat-form-field>
-                </div>
-
-                <mat-form-field appearance="outline" class="form-field full-width">
-                    <mat-label>Subject</mat-label>
-                    <input matInput formControlName="subject" placeholder="Subject">
-                    <mat-error *ngIf="contactForm.get('subject')?.hasError('required')">Subject is required</mat-error>
-                </mat-form-field>
-
-                <mat-form-field appearance="outline" class="form-field full-width">
-                    <mat-label>Message</mat-label>
-                    <textarea matInput formControlName="message" placeholder="Your Message" rows="5"></textarea>
-                    <mat-error *ngIf="contactForm.get('message')?.hasError('required')">Message is required</mat-error>
-                </mat-form-field>
-
-                <div class="contact-actions">
-                    <button mat-raised-button color="accent" class="huge-btn glow-teal" type="submit" [disabled]="contactForm.invalid || isSubmitting">
-                        {{ isSubmitting ? 'SENDING...' : 'SEND MESSAGE' }}
-                    </button>
-                </div>
-            </form>
-        </div>
-
-        <div class="footer-bottom">
-            <p class="mono-font">© 2025 Jefferson Guanzing. Built with Angular & Angular Material.</p>
-        </div>
+    <div class="contact-actions">
+      <a class="contact-action contact-action--primary" [href]="'mailto:' + email">Email me</a>
+      <a
+        class="contact-action contact-action--secondary"
+        [href]="linkedIn"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        View LinkedIn
+      </a>
     </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-row">
+      <p>© 2026 Jefferson Guanzing</p>
+      <p>Designed &amp; built with care.</p>
+    </div>
+  </footer>
 </section>

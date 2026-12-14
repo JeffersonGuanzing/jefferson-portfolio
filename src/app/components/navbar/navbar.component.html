@@ -1,22 +1,51 @@
-<mat-toolbar color="primary" class="navbar-toolbar sticky-nav">
-    <div class="container navbar-container">
-        <div class="logo-group clickable" (click)="scrollToSection('hero')">
-            <span class="logo-text syne-800">JEFFERSON</span>
-            <span class="logo-dot">.</span>
-        </div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" (click)="scrollToSection('top'); $event.preventDefault()">
+      JG<span class="logo-dot">.</span>
+    </a>
 
-        <span class="spacer"></span>
+    <nav class="nav" aria-label="Primary">
+      <button
+        type="button"
+        class="nav-link"
+        *ngFor="let link of navLinks"
+        (click)="scrollToSection(link.target)"
+      >
+        {{ link.label }}
+      </button>
+    </nav>
 
-        <div class="nav-links hide-mobile">
-            <button mat-button class="mono-font" (click)="scrollToSection('about')">/about</button>
-            <button mat-button class="mono-font" (click)="scrollToSection('experience')">/experience</button>
-            <button mat-button class="mono-font" (click)="scrollToSection('skills')">/skills</button>
-            <button mat-button class="mono-font" (click)="scrollToSection('projects')">/projects</button>
-            <button mat-button class="mono-font" (click)="scrollToSection('education')">/education</button>
-        </div>
+    <a
+      class="btn btn-outline resume-btn"
+      href="Jefferson-Guanzing-Resume.pdf"
+      download="Jefferson-Guanzing-Resume.pdf"
+    >
+      Download résumé
+    </a>
 
-        <button mat-raised-button color="accent" class="hire-me-btn glow-teal" (click)="scrollToSection('contact')">
-            HIRE ME
-        </button>
-    </div>
-</mat-toolbar>
+    <button
+      type="button"
+      class="menu-toggle"
+      [attr.aria-expanded]="menuOpen()"
+      aria-controls="mobile-menu"
+      aria-label="Toggle navigation"
+      (click)="toggleMenu()"
+    >
+      <span class="menu-bar" [class.open]="menuOpen()"></span>
+    </button>
+  </div>
+
+  <div id="mobile-menu" class="mobile-menu" [class.open]="menuOpen()">
+    <button
+      type="button"
+      class="nav-link"
+      *ngFor="let link of navLinks"
+      (click)="scrollToSection(link.target)"
+    >
+      {{ link.label }}
+    </button>
+    <a class="btn btn-outline" href="Jefferson-Guanzing-Resume.pdf" download="Jefferson-Guanzing-Resume.pdf">
+      Download résumé
+    </a>
+  </div>
+</header>

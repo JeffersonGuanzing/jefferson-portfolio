@@ -1,44 +1,56 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { MatCardModule } from '@angular/material/card';
-import { MatChipsModule } from '@angular/material/chips';
 
 @Component({
   selector: 'app-skills',
   standalone: true,
-  imports: [CommonModule, MatCardModule, MatChipsModule],
+  imports: [CommonModule],
   templateUrl: './skills.component.html',
   styleUrl: './skills.component.scss',
 })
 export class SkillsComponent {
-  skillGroups = [
+  readonly skillGroups = [
     {
-      name: 'Languages',
-      skills: ['C#', 'JavaScript', 'Java', 'PHP', 'C', 'Bash', 'Lua']
+      name: 'Backend & API',
+      skills: [
+        'C#',
+        'ASP.NET Core',
+        'ASP.NET MVC',
+        'REST Web API',
+        'GraphQL / Hot Chocolate',
+        'EF Core',
+        'LINQ',
+      ],
     },
     {
-      name: 'Frameworks & Libraries',
-      skills: ['Angular', 'Blazor', '.NET Core', 'Entity Framework Core', 'ASP.NET MVC', 'SignalR', 'Node.js', 'React', 'Tailwind CSS', 'jQuery']
+      name: 'Frontend',
+      skills: ['Angular', 'PrimeNG', 'React', 'TypeScript', 'JavaScript', 'Blazor', 'MudBlazor'],
     },
     {
-      name: 'Architecture & Patterns',
-      skills: ['Clean Architecture', 'MVVM', 'RESTful API Design', 'GraphQL', 'JWT Auth', 'Real-Time Systems']
+      name: 'Data & architecture',
+      skills: [
+        'SQL Server',
+        'PostgreSQL',
+        'MySQL',
+        'Clean Architecture',
+        'CQRS / MediatR',
+        'SOLID',
+        'Transactional Outbox',
+      ],
     },
     {
-      name: 'Databases',
-      skills: ['MS SQL Server', 'MySQL', 'SQLite']
+      name: 'Cloud, delivery & quality',
+      skills: [
+        'Azure',
+        'Azure DevOps',
+        'GitHub Actions',
+        'MassTransit',
+        'Azure Service Bus',
+        'xUnit',
+        'Moq',
+        'Integration Testing',
+        'Keycloak / JWT',
+      ],
     },
-    {
-      name: 'Cloud & DevOps',
-      skills: ['Microsoft Azure', 'Azure DevOps', 'GitHub Actions (CI/CD)', 'Git', 'GitHub']
-    },
-    {
-      name: 'Tools',
-      skills: ['Postman', 'Figma', 'Notion']
-    },
-    {
-      name: 'AI / LLM',
-      skills: ['AI/LLM Integration', 'Cloud Platforms']
-    }
   ];
 }

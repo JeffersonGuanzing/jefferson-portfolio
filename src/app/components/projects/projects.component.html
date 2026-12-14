@@ -1,35 +1,293 @@
-<!-- <section id="projects" class="projects-section container">
-    <div class="section-tag mono-font">/built_solutions</div>
-    
-    <div class="projects-grid">
-        <mat-card class="project-card glow-teal" *ngFor="let project of projects">
-            <div class="project-image-container">
-                <div class="project-image-placeholder">
-                    <mat-icon>code</mat-icon>
-                </div>
+<section id="work" class="section">
+  <div class="section-heading">
+    <p class="section-label">Selected work</p>
+    <h2 class="section-title">Products built end to end.</h2>
+    <p class="section-subtitle">
+      Enterprise systems delivered across inventory, education, and service operations.
+    </p>
+  </div>
+
+  <div class="projects-grid">
+    <!-- Tally — Warehouse & Inventory Management -->
+    <article class="project-card">
+      <div class="project-preview" aria-hidden="true">
+        <div class="preview-bar">
+          <span class="preview-brand">TALLY</span>
+          <span class="preview-page">Dashboard</span>
+        </div>
+        <div class="preview-body">
+          <div class="metric-grid">
+            <div class="metric"><strong>24</strong><span>Active operations</span></div>
+            <div class="metric"><strong>9</strong><span>Pending actions</span></div>
+            <div class="metric"><strong>82%</strong><span>Avg completion</span></div>
+          </div>
+
+          <div class="panel">
+            <p class="panel-title">Pending tasks</p>
+            <div class="table">
+              <div class="table-row table-head">
+                <span>Operation</span><span>Type</span><span>Status</span>
+              </div>
+              <div class="table-row">
+                <span>Receive PO-1048</span><span>Inbound</span
+                ><span class="status-info">In progress</span>
+              </div>
+              <div class="table-row">
+                <span>Cycle count · Zone B</span><span>Audit</span><span>Assigned</span>
+              </div>
+              <div class="table-row">
+                <span>Putaway · Bin A-12</span><span>Putaway</span
+                ><span class="status-open">Awaiting approval</span>
+              </div>
+              <div class="table-row">
+                <span>Approve · GRN-2081</span><span>Approval</span
+                ><span class="status-done">Completed</span>
+              </div>
             </div>
-            
-            <mat-card-header>
-                <mat-card-title class="syne-800">{{ project.title }}</mat-card-title>
-            </mat-card-header>
-            
-            <mat-card-content>
-                <p class="project-description">{{ project.description }}</p>
-                <div class="project-tags">
-                    <mat-chip-set>
-                        <mat-chip *ngFor="let tag of project.tags" class="mini-chip">{{ tag }}</mat-chip>
-                    </mat-chip-set>
-                </div>
-            </mat-card-content>
-            
-            <mat-card-actions align="end">
-                <a mat-button [href]="project.repoUrl" target="_blank" class="mono-font project-link">
-                    <mat-icon>source</mat-icon> REPO
-                </a>
-                <a mat-flat-button color="accent" [href]="project.liveUrl" target="_blank" class="mono-font live-link glow-teal">
-                    <mat-icon>launch</mat-icon> LIVE
-                </a>
-            </mat-card-actions>
-        </mat-card>
-    </div>
-</section> -->
+          </div>
+        </div>
+      </div>
+
+      <div class="project-body">
+        <p class="project-eyebrow">01 / Warehouse &amp; Inventory</p>
+        <h3 class="project-title">Tally</h3>
+        <p class="project-summary">
+          Multi-tenant inventory platform for warehouse locations, zones, and bins, with auditable
+          stock checkpoints.
+        </p>
+        <p class="project-contribution">
+          <span>Built</span> checkpoint transitions, cycle counting, audit history, and role-based
+          operational dashboards.
+        </p>
+        <ul class="tags" aria-label="Technologies used">
+          <li>.NET Core</li>
+          <li>Angular</li>
+          <li>GraphQL</li>
+          <li>SignalR</li>
+        </ul>
+        <p class="project-meta">Private project <span aria-hidden="true">·</span> Jan – Nov 2026</p>
+      </div>
+    </article>
+
+    <!-- Student Portal -->
+    <article class="project-card">
+      <div class="project-preview" aria-hidden="true">
+        <div class="preview-bar">
+          <span class="preview-brand">STUDENT</span>
+          <span class="preview-page">Overview</span>
+        </div>
+        <div class="preview-body">
+          <div class="overview-grid">
+            <div class="info-card profile-card">
+              <span class="avatar">AR</span>
+              <div>
+                <p class="info-name">Alex Rivera</p>
+                <p class="info-sub">BS Information Technology · 2026-01482</p>
+              </div>
+            </div>
+            <div class="info-card standing-card">
+              <p class="info-label">Academic standing</p>
+              <p class="standing-value">Good standing</p>
+              <p class="standing-meta">GPA <b>3.62</b> · 18 units</p>
+            </div>
+          </div>
+
+          <div class="week-panel">
+            <p class="panel-title">This week</p>
+            <div class="week">
+              <div class="week-day">
+                <span class="day-label">Mon</span>
+                <div class="class-block"><strong>Data Structures</strong><span>09:00</span></div>
+                <div class="class-block"><strong>Web Systems</strong><span>13:00</span></div>
+              </div>
+              <div class="week-day">
+                <span class="day-label">Tue</span>
+                <div class="class-block"><strong>Databases</strong><span>10:30</span></div>
+                <div class="class-block"><strong>Networks</strong><span>14:00</span></div>
+              </div>
+              <div class="week-day">
+                <span class="day-label">Wed</span>
+                <div class="class-block"><strong>Data Structures</strong><span>09:00</span></div>
+                <div class="class-block"><strong>Capstone</strong><span>11:00</span></div>
+              </div>
+              <div class="week-day">
+                <span class="day-label">Thu</span>
+                <div class="class-block"><strong>Web Systems</strong><span>13:00</span></div>
+                <div class="class-block"><strong>Databases</strong><span>15:30</span></div>
+              </div>
+              <div class="week-day">
+                <span class="day-label">Fri</span>
+                <div class="class-block"><strong>Networks</strong><span>10:30</span></div>
+                <div class="class-block"><strong>Capstone</strong><span>14:00</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-body">
+        <p class="project-eyebrow">02 / School Management</p>
+        <h3 class="project-title">Student Portal</h3>
+        <p class="project-summary">
+          Student portal covering admissions, enrollment, tuition, and academic records in one
+          self-service flow.
+        </p>
+        <p class="project-contribution">
+          <span>Built</span> document uploads, course-load changes, student requests, and Stripe
+          payment flows.
+        </p>
+        <ul class="tags" aria-label="Technologies used">
+          <li>Angular</li>
+          <li>.NET Core</li>
+          <li>Stripe</li>
+          <li>Keycloak</li>
+        </ul>
+        <p class="project-meta">Private project <span aria-hidden="true">·</span> Jan – Nov 2026</p>
+      </div>
+    </article>
+
+    <!-- Faculty Portal -->
+    <article class="project-card">
+      <div class="project-preview" aria-hidden="true">
+        <div class="preview-bar">
+          <span class="preview-brand">FACULTY</span>
+          <span class="preview-page">Applications</span>
+        </div>
+        <div class="preview-body">
+          <div class="tabs">
+            <span class="tab active">Applications</span>
+            <span class="tab">Exam bookings</span>
+          </div>
+          <div class="table apps-table">
+            <div class="table-row table-head">
+              <span>Applicant</span><span>Exam status</span><span>Status</span>
+            </div>
+            <div class="table-row">
+              <span>Maria Cruz</span><span>Scheduled</span
+              ><span class="status-info">For review</span>
+            </div>
+            <div class="table-row">
+              <span>Daniel Reyes</span><span>Passed</span><span class="status-done">Approved</span>
+            </div>
+            <div class="table-row">
+              <span>Sofia Lim</span><span>Not booked</span><span>New</span>
+            </div>
+            <div class="table-row">
+              <span>James Tan</span><span>Scheduled</span
+              ><span class="status-open">Waitlisted</span>
+            </div>
+            <div class="table-row">
+              <span>Ana Flores</span><span>Passed</span><span class="status-done">Approved</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-body">
+        <p class="project-eyebrow">03 / School Management</p>
+        <h3 class="project-title">Faculty Portal</h3>
+        <p class="project-summary">
+          Staff back office for admissions review, academic setup, scheduling, grades, and payment
+          tracking.
+        </p>
+        <p class="project-contribution">
+          <span>Built</span> application review, program and section setup, grade encoding, and
+          role-based staff access.
+        </p>
+        <ul class="tags" aria-label="Technologies used">
+          <li>Angular</li>
+          <li>.NET Core</li>
+          <li>SignalR</li>
+          <li>Keycloak</li>
+        </ul>
+        <p class="project-meta">Private project <span aria-hidden="true">·</span> Jan – Nov 2026</p>
+      </div>
+    </article>
+
+    <!-- Cartint -->
+    <article class="project-card">
+      <div class="project-preview" aria-hidden="true">
+        <div class="preview-bar">
+          <span class="preview-brand">CARTINT</span>
+          <span class="preview-page">Bookings</span>
+        </div>
+        <div class="preview-body">
+          <div class="metric-grid">
+            <div class="metric"><strong>12</strong><span>Today's bookings</span></div>
+            <div class="metric"><strong>4</strong><span>Pending requests</span></div>
+            <div class="metric"><strong>8</strong><span>Confirmed</span></div>
+          </div>
+
+          <div class="panel">
+            <p class="panel-title">Upcoming appointments</p>
+            <div class="table">
+              <div class="table-row table-head">
+                <span>Booking</span><span>Service</span><span>Status</span>
+              </div>
+              <div class="table-row">
+                <span>CT-1042</span><span>Ceramic tint</span
+                ><span class="status-done">Confirmed</span>
+              </div>
+              <div class="table-row">
+                <span>CT-1043</span><span>Carbon tint</span><span class="status-open">Pending</span>
+              </div>
+              <div class="table-row">
+                <span>CT-1044</span><span>Security film</span
+                ><span class="status-info">In progress</span>
+              </div>
+              <div class="table-row">
+                <span>CT-1045</span><span>Ceramic tint</span
+                ><span class="status-done">Confirmed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-body">
+        <p class="project-eyebrow">04 / Service Booking</p>
+        <h3 class="project-title">Cartint</h3>
+        <p class="project-summary">
+          Vehicle tint booking platform with a customer portal and staff tools for scheduling,
+          payments, and inventory.
+        </p>
+        <p class="project-contribution">
+          <span>Built</span> slot-conflict-safe booking, rescheduling, payment tracking, and
+          inventory usage across API and SPA.
+        </p>
+        <ul class="tags" aria-label="Technologies used">
+          <li>Angular 19</li>
+          <li>ASP.NET Core</li>
+          <li>EF Core</li>
+        </ul>
+        <p class="project-meta project-meta--links">
+          <span>Public project</span>
+          <span class="meta-links">
+            <a
+              href="https://github.com/JeffersonGuanzing/cartint-spa"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Frontend (SPA) <span aria-hidden="true">↗</span>
+            </a>
+            <a
+              href="https://github.com/JeffersonGuanzing/cartint-api"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Backend (API) <span aria-hidden="true">↗</span>
+            </a>
+          </span>
+        </p>
+      </div>
+    </article>
+  </div>
+
+  <div class="note">
+    <span class="note-label">Note</span>
+    <span class="note-text">
+      UI previews are illustrative recreations with sample data. Full screenshots for private
+      projects are available on request.
+    </span>
+  </div>
+</section>

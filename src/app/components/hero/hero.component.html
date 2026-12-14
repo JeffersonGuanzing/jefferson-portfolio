@@ -1,55 +1,65 @@
-<section id="hero" class="hero-section">
-    <div class="grid-bg"></div>
-    <div class="scanlines"></div>
-    <div class="particles-container">
-        <div class="particle p1"></div>
-        <div class="particle p2"></div>
-        <div class="particle p3"></div>
+<section id="hero" class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Full-stack .NET developer / Philippines</p>
+
+    <h1 class="hero-title">Reliable .NET software, from API to interface.</h1>
+
+    <p class="hero-bio">
+      I’m Jefferson, a full-stack developer with 3+ years building enterprise applications with .NET,
+      Angular, and SQL Server.
+    </p>
+
+    <div class="hero-actions">
+      <button type="button" class="btn btn-primary" (click)="scrollToSection('work')">
+        Explore my work
+      </button>
+      <button type="button" class="btn btn-outline" (click)="scrollToSection('contact')">
+        Get in touch
+      </button>
     </div>
 
-    <div class="container hero-container">
-        <div class="hero-content">
-            <div class="system-tag-container">
-                <p class="mono-font accent-cyan system-tag">
-                    <span class="tag-label">/system_init:</span>
-                    <span class="tag-status">INITIALIZED</span>
-                </p>
-            </div>
+    <div class="availability">
+      <span class="availability-dot" aria-hidden="true"></span>
+      <span>Open to remote opportunities</span>
+    </div>
+  </div>
 
-            <div class="name-container">
-                <h1 class="hero-name display-font">
-                    <span class="first-name">JEFFERSON</span>
-                    <span class="last-name">GUANZING</span>
-                </h1>
-            </div>
-
-            <div class="typewriter-container glass-panel">
-                <span class="typewriter-text mono-font">{{ currentRole() }}</span>
-                <span class="cursor">_</span>
-            </div>
-
-            <p class="hero-bio">
-                Over 2 years of experience crafting <span class="highlight">high-performance</span> fintech and web
-                systems.
-                Specialized in <span class="highlight">C#</span>, <span class="highlight">.NET Core</span>, and robust
-                <span class="highlight">API Architectures</span>.
-            </p>
-
-            <div class="hero-actions">
-                <button mat-flat-button class="btn-primary glow-teal" (click)="scrollToSection('experience')">
-                    VIEW MY WORK
-                </button>
-                <a mat-stroked-button class="btn-secondary cv-btn glass-panel" href="Jefferson-Guanzing-Resume.pdf"
-                    target="_blank" download="Jefferson-Guanzing-Resume.pdf">
-                    <mat-icon>download</mat-icon>
-                    DOWNLOAD CV
-                </a>
-            </div>
-        </div>
+  <aside class="code-card" aria-label="Developer profile code snippet">
+    <div class="code-bar">
+      <span class="window-dots" aria-hidden="true">
+        <i></i><i></i><i></i>
+      </span>
+      <span class="window-file">jefferson.dev.ts</span>
     </div>
 
-    <div class="scroll-indicator" (click)="scrollToSection('about')">
-        <span class="mono-font">SCROLL_DOWN</span>
-        <mat-icon class="scroll-icon">expand_more</mat-icon>
+    <div class="divider"></div>
+
+    <div class="code-body">
+      <p class="code-line tok-accent">const developer = &#123;</p>
+      <p class="code-line indent"><span class="tok-prop">name:&nbsp;</span><span class="tok-string">"Jefferson Guanzing"</span>,</p>
+      <p class="code-line indent"><span class="tok-prop">role:&nbsp;</span><span class="tok-string">"Full-Stack .NET Developer"</span>,</p>
+      <p class="code-line indent"><span class="tok-prop">stack:&nbsp;</span><span class="tok-string">["C#", ".NET", "Angular"]</span>,</p>
+      <p class="code-line indent"><span class="tok-prop">focus:&nbsp;</span><span class="tok-string">["Backend", "Frontend", "Data"]</span>,</p>
+      <p class="code-line indent"><span class="tok-prop">principles:&nbsp;</span><span class="tok-string">["Clean Code", "SOLID"]</span>,</p>
+      <p class="code-line indent"><span class="tok-prop">mindset:&nbsp;</span><span class="tok-string">'Build with purpose'</span></p>
+      <p class="code-line tok-accent">&#125;;</p>
     </div>
+
+    <div class="divider"></div>
+
+    <div class="quick-facts">
+      <div class="fact">
+        <strong>03+</strong>
+        <span>Years experience</span>
+      </div>
+      <div class="fact">
+        <strong>Full</strong>
+        <span>Stack delivery</span>
+      </div>
+      <div class="fact">
+        <strong>Clean</strong>
+        <span>Architecture</span>
+      </div>
+    </div>
+  </aside>
 </section>
